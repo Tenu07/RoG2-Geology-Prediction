@@ -42,5 +42,9 @@ catboost_info/
 .DS_Store
 Thumbs.db
 
-# Models folder
-models/
+# Root models folder (large training files — not committed)
+/models/
+
+# Allow deployment models inside app/
+!app/models/
+!app/models/**

@@ -21,7 +21,9 @@ app.add_middleware(
 )
 
 # Load model ONCE at startup — not per request
-MODELS_DIR = "models"
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+MODELS_DIR = os.path.join(BASE_DIR, "models")
+
 model = joblib.load(os.path.join(MODELS_DIR, "final_model_deploy.pkl"))
 scaler = joblib.load(os.path.join(MODELS_DIR, "scaler.pkl"))
 feature_cols = joblib.load(os.path.join(MODELS_DIR, "feature_cols.pkl"))
