@@ -1,0 +1,46 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Build folders
+dist/
+build/
+
+# Python package folders
+*.egg-info/
+
+# CatBoost
+catboost_info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models folder
+models/
